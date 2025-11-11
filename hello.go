@@ -3,5 +3,5 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Println("Hello, I'm 张三!")
+	fmt.Println("Hello, I'm 李四!")
 }
